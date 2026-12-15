@@ -1,0 +1,24 @@
+{
+  "name": "Hefei Luogang | FSEC 2026 • v6.6 Slalom 16 Autocross",
+  "description": "FSEC 2026 • v6.6 Slalom 16 Autocross. Team-marked racing line with three open slaloms. Reference 1055.0 m. AI spline 1041.5 m. Yellow poles 4 + 5 + 4 at 16 m, 8 grid and service slots. Flying-lap circuit with a first and second run access loop. Offline assistant and independent cone timing require CSP. All cones are visual only. Approximate reconstruction. Base environment by S.Victor, additional textures by Studio 397. Original AC base by Berlin, Kimi and Pyplant / NRTFSAE.",
+  "tags": [
+    "autocross",
+    "China",
+    "FSEC",
+    "race",
+    "practice"
+  ],
+  "geotags": [
+    "31.7754984",
+    "117.3048027"
+  ],
+  "country": "China",
+  "city": "Hefei",
+  "length": "1041m",
+  "width": "4.5m",
+  "pitboxes": "8",
+  "run": "counter-clockwise",
+  "year": 2026,
+  "author": "S.Victor / Kimi / Pyplant / NRTFSAE",
+  "version": "6.6"
+}
