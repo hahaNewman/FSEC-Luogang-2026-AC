@@ -2,19 +2,19 @@
 
 # FSEC 2026 · Hefei Luogang Park (`v6.6 Slalom 16`)
 
-**Assetto Corsa 赛道模组 · 合肥骆岗公园 FSEC 2026 高速避障 & 耐久赛双布局**
+**Assetto Corsa Track Mod · Autocross & Endurance Layouts with 16 m Slaloms & Blue-Flag Passing Zones**
 
 [![Release](https://img.shields.io/github/v/release/hahaNewman/FSEC-Luogang-2026-AC?label=Latest%20Release&color=00B894)](https://github.com/hahaNewman/FSEC-Luogang-2026-AC/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Assetto Corsa](https://img.shields.io/badge/Assetto%20Corsa-CSP%20Track%20Scripts-orange.svg)](#安装与使用--installation)
+[![Assetto Corsa](https://img.shields.io/badge/Assetto%20Corsa-CSP%20Track%20Scripts-orange.svg)](#installation)
 
 <p>
-  <a href="https://github.com/hahaNewman/FSEC-Luogang-2026-AC/releases/download/v6.6-Slalom16/FSEC_Luogang_2026_v6_6_Slalom16_CM.zip">直接下载赛道包</a> •
-  <a href="#-赛道布局与亮点--features">赛道亮点</a> •
-  <a href="#-16-米绕桩与-ai-工程校验--slalom--ai">绕桩与 AI 校验</a> •
-  <a href="#-实景测绘与图集--gallery">图集</a> •
-  <a href="#-安装与使用--installation">安装指南</a> •
-  <a href="https://github.com/hahaNewman/FSEC-E18X-Ultra-AC">配套 E18X Ultra 赛车仓库</a>
+  <a href="https://github.com/hahaNewman/FSEC-Luogang-2026-AC/releases/download/v6.6-Slalom16/FSEC_Luogang_2026_v6_6_Slalom16_CM.zip">Download Track Pack</a> •
+  <a href="#track-layouts--features">Layouts & Features</a> •
+  <a href="#16-m-slaloms--ai-verification">Slaloms & AI</a> •
+  <a href="#field-survey--gallery">Gallery</a> •
+  <a href="#installation">Installation</a> •
+  <a href="https://github.com/hahaNewman/FSEC-E18X-Ultra-AC">Paired E18X Ultra Car Repo</a>
 </p>
 
 <img src="assets/images/track_endurance.png" alt="FSEC 2026 Hefei Luogang Endurance Preview" width="92%" />
@@ -23,41 +23,41 @@
 
 ---
 
-## 📦 下载安装包 / Download
+## Download
 
-由于赛道完整 Content Manager 安装包超过 GitHub 单文件 100 MB 的 Git 推送限制，完整压缩包托管在本仓库的 **[GitHub Releases](https://github.com/hahaNewman/FSEC-Luogang-2026-AC/releases/latest)** 中：
+Because the full Content Manager track package exceeds GitHub's 100 MB single-file Git push limit, the complete archive is hosted in **[GitHub Releases](https://github.com/hahaNewman/FSEC-Luogang-2026-AC/releases/latest)**:
 
-| 赛道包 | 文件名 | 版本 | 赛道 ID | 大小 | 下载 |
+| Track Pack | Filename | Version | Track Folder ID | Size | Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **FSEC 2026 合肥骆岗赛道** | `FSEC_Luogang_2026_v6_6_Slalom16_CM.zip` | `v6.6 Slalom 16` | `fsec_luogang_2026_v6_6` | ~238.6 MB | [直接下载 ZIP](https://github.com/hahaNewman/FSEC-Luogang-2026-AC/releases/download/v6.6-Slalom16/FSEC_Luogang_2026_v6_6_Slalom16_CM.zip) |
+| **FSEC 2026 Hefei Luogang** | `FSEC_Luogang_2026_v6_6_Slalom16_CM.zip` | `v6.6 Slalom 16` | `fsec_luogang_2026_v6_6` | ~238.6 MB | [Direct ZIP Download](https://github.com/hahaNewman/FSEC-Luogang-2026-AC/releases/download/v6.6-Slalom16/FSEC_Luogang_2026_v6_6_Slalom16_CM.zip) |
 
-> 🏎️ **配套赛车模组**：推荐搭配独立开源仓库 **[UNNC Speeduck · E18X Vespera Ultra (`0.10.7X-Ultra`)](https://github.com/hahaNewman/FSEC-E18X-Ultra-AC)** 同场测试与圈速对比。
+> **Paired Car Mod**: Recommended to test alongside our separate open-source car repository **[UNNC Speeduck · E18X Vespera Ultra (`0.10.7X-Ultra`)](https://github.com/hahaNewman/FSEC-E18X-Ultra-AC)**.
 
 ---
 
-## 🏁 赛道布局与亮点 / Features
+## Track Layouts & Features
 
-**`fsec_luogang_2026_v6_6`** 基于 2026 中国大学生电动方程式大赛（FSEC）合肥骆岗公园场地路线、实地徒步 GPS 轨迹与车手手绘赛车线联合重构，提供 **Autocross（高速避障）** 与 **Endurance（耐久赛）** 两个独立布局：
+**`fsec_luogang_2026_v6_6`** reconstructs the 2026 Formula Student Electric China (FSEC) circuit at Hefei Luogang Park using on-site GPS walk traces and team-marked racing lines. It includes **Autocross** and **Endurance** layouts, each supporting **8 grid slots and 8 pit boxes**.
 
 <div align="center">
   <img src="assets/images/track_autocross.png" alt="Autocross Preview" width="49%" />
   <img src="assets/images/track_endurance.png" alt="Endurance Preview" width="49%" />
 </div>
 
-### 核心规格
+### Key Specifications
 
-| 参数 | 数值 / 说明 |
+| Parameter | Details |
 | :--- | :--- |
-| **地点 / 坐标** | 中国 · 合肥骆岗公园 (`31.7754984, 117.3048027`) |
-| **方向 / 赛道宽度** | 逆时针 (`counter-clockwise`) · 约 `4.5 m` |
-| **参考线 / AI 线长度** | 主线参考长 `1,055.0 m` · 优化 AI 走线长 `1,041.5 m` |
-| **发车位 / 维修位** | 两布局均支持 **8 个发车位 + 8 个维修位** |
-| **绕桩配置** | 三段开放式 16 米绕桩，共 `4 + 5 + 4` 根黄桩（桩桶无固定碰撞） |
+| **Location / Coordinates** | Hefei Luogang Park, China (`31.7754984, 117.3048027`) |
+| **Direction / Width** | Counter-clockwise · `~4.5 m` |
+| **Reference / AI Spline Length** | `1,055.0 m` reference line · `1,041.5 m` optimized AI spline |
+| **Grid / Pit Capacity** | **8 grid slots + 8 pit boxes** on both layouts |
+| **Slalom Configuration** | Three open 16 m slalom zones (`4 + 5 + 4` yellow cones, visual-only / non-collidable) |
 
-### 双模式说明
+### Layout Modes
 
-- **Autocross（高速避障）**：Flying-lap 赛道模式，包含第一次发车与第二次发车引导环线。
-- **Endurance（耐久赛）**：保留车手更换通道（Driver Change Loop）与 **3 处左侧蓝旗让车区**；配合 CSP 脚本实现动态 AI 引导、蓝旗判罚与最低 `2.1 s` 放行等待检查，确认后方来车安全再并回主线。
+- **Autocross**: Flying-lap layout featuring first-run and second-run access loops.
+- **Endurance**: Adds the driver-change loop and **3 left-side blue-flag passing lanes** with CSP scripting for dynamic AI yield guidance, `CLEAR` detection, and a minimum `2.1 s` safe-merge check against approaching traffic.
 
 <div align="center">
   <img src="assets/images/layout_autocross.png" alt="Autocross Schematic" width="49%" />
@@ -66,14 +66,14 @@
 
 ---
 
-## 📐 16 米绕桩与 AI 工程校验 / Slalom & AI
+## 16 m Slaloms & AI Verification
 
-- **16 米绕桩几何**：黄桩可从任一侧起绕并逐根交替，进出口按首尾黄桩到边桩门中点在绕桩轴线上的投影测量：
-  - **绕桩 01（去程）**：4 根黄桩，间距 `16 m`，入口 `11.57 m` / 出口 `11.42 m`
-  - **绕桩 02（去程）**：5 根黄桩，间距 `16 m`，入口 `23.89 m` / 出口 `23.89 m`
-  - **绕桩 03（回程）**：4 根黄桩，间距 `16 m`，入口 `27.13 m` / 出口 `27.13 m`
-- **工程导出数据**：各布局 `ui` 目录内置 `cones.csv`（桩位）、`centerline.csv`（参考线）、`ai_line.csv`（导出走线及 DRe24 离线规划速度），以及 `clearances.csv`（护栏净距）。
-- **日志速度复核**：AI 完成一圈后，可在 `Documents\Assetto Corsa\logs\custom_shaders_patch.log` 中搜索 `LG66_S16`，查看各段 `min_kmh`、`avg_kmh` 与 `max_kmh`（DRe24 干地桩间规划速度约 `54 km/h`）。
+- **16 m Slalom Geometry**: Enter from either side of the first yellow cone and alternate cleanly; entry/exit distances are measured along the slalom axis to the bounding gate midpoints:
+  - **Slalom 01 (Outbound)**: 4 yellow cones, `16 m` spacing, entry `11.57 m` / exit `11.42 m`
+  - **Slalom 02 (Outbound)**: 5 yellow cones, `16 m` spacing, entry `23.89 m` / exit `23.89 m`
+  - **Slalom 03 (Return)**: 4 yellow cones, `16 m` spacing, entry `27.13 m` / exit `27.13 m`
+- **Exported Engineering Data**: Each layout's `ui/` folder includes `cones.csv`, `centerline.csv`, `ai_line.csv` (with offline DRe24 target speeds), and `clearances.csv` (barrier clearances).
+- **CSP Log Speed Verification**: After an AI lap, search `LG66_S16` in `Documents\Assetto Corsa\logs\custom_shaders_patch.log` to inspect per-sector `min_kmh`, `avg_kmh`, and `max_kmh` (DRe24 dry slalom target speed is `~54 km/h`).
 
 <div align="center">
   <img src="assets/images/track_slalom_analysis.png" alt="Slalom 16 and AI Line Analysis" width="94%" />
@@ -83,47 +83,47 @@
 
 ---
 
-## 📸 实景测绘与图集 / Gallery
+## Field Survey & Gallery
 
 <div align="center">
   <img src="assets/images/track_gps_walk.jpg" alt="GPS Walk Record at Luogang Park" width="38%" />
   &nbsp;&nbsp;
   <img src="assets/images/team_luogang_2026.jpg" alt="UNNC Speeduck at FSEC 2026" width="56%" />
-  <p><em>左：合肥骆岗公园 1.05 km 实地步行 GPS 轨迹测绘 · 右：UNNC Speeduck 车队 2026 FSEC 合影</em></p>
+  <p><em>Left: 1.05 km on-site GPS walk trace at Hefei Luogang Park · Right: UNNC Speeduck team at FSEC 2026</em></p>
 </div>
 
 ---
 
-## 🛠️ 安装与使用 / Installation
+## Installation
 
-1. 前往 **[GitHub Releases](https://github.com/hahaNewman/FSEC-Luogang-2026-AC/releases/latest)** 下载 [`FSEC_Luogang_2026_v6_6_Slalom16_CM.zip`](https://github.com/hahaNewman/FSEC-Luogang-2026-AC/releases/download/v6.6-Slalom16/FSEC_Luogang_2026_v6_6_Slalom16_CM.zip)。
-2. **安装方式（二选一）**：
-   - **Content Manager（推荐）**：直接将 `.zip` 拖入 Content Manager 安装，搜索 `v6.6 Slalom 16`，选择 `Autocross` 或 `Endurance` 即可。
-   - **手动安装**：将压缩包内的 `content/` 目录解压合并至 Assetto Corsa 游戏根目录。
-3. **版本兼容性**：`v6.6` 使用独立目录 `fsec_luogang_2026_v6_6`，与 `v6.5` 互不冲突，**无需叠加 Pace 1 补丁**。
-4. **CSP 设置**：请开启 **CSP 赛道脚本（Track Scripts）** 并允许离线物理控制，以启用动态 AI 引导、蓝旗让车与绕桩计时功能。
-5. 更多细节可查看 [`docs/Track_Luogang_v6.6_Readme_CN.txt`](docs/Track_Luogang_v6.6_Readme_CN.txt)。
+1. Download [`FSEC_Luogang_2026_v6_6_Slalom16_CM.zip`](https://github.com/hahaNewman/FSEC-Luogang-2026-AC/releases/download/v6.6-Slalom16/FSEC_Luogang_2026_v6_6_Slalom16_CM.zip) from **[GitHub Releases](https://github.com/hahaNewman/FSEC-Luogang-2026-AC/releases/latest)**.
+2. **Install (choose one)**:
+   - **Content Manager (Recommended)**: Drag and drop the `.zip` into Content Manager, search for `v6.6 Slalom 16`, and choose `Autocross` or `Endurance`.
+   - **Manual**: Extract the `content/` folder inside the archive into your Assetto Corsa root directory.
+3. **Compatibility**: `v6.6` uses its own standalone folder (`fsec_luogang_2026_v6_6`), does not conflict with `v6.5`, and **does not require Pace 1 patches**.
+4. **CSP Settings**: Enable **CSP Track Scripts** and offline physics control to use dynamic AI guidance, blue-flag passing zones, and slalom timing.
+5. Additional notes (Chinese) are available in [`docs/Track_Luogang_v6.6_Readme_CN.txt`](docs/Track_Luogang_v6.6_Readme_CN.txt).
 
 ---
 
-## 📂 仓库结构 / Repository Structure
+## Repository Structure
 
 ```text
 FSEC-Luogang-2026-AC/
 ├── assets/
-│   └── images/                  # 赛道预览图、Autocross/Endurance 示意图、绕桩校验图、GPS 测绘与合影
+│   └── images/                  # Track previews, schematics, slalom verification, GPS trace, and team photo
 ├── docs/
-│   ├── Track_Luogang_v6.6_Readme_CN.txt  # 赛道安装、16m 绕桩与日志复核说明
-│   ├── ui_track_autocross.json  # Autocross 布局元数据
-│   └── ui_track_endurance.json  # Endurance 布局元数据
+│   ├── Track_Luogang_v6.6_Readme_CN.txt  # Track installation & 16m slalom notes (Chinese)
+│   ├── ui_track_autocross.json  # Autocross layout metadata
+│   └── ui_track_endurance.json  # Endurance layout metadata
 ├── LICENSE                      # MIT License
 └── README.md
 ```
 
 ---
 
-## 致谢与许可 / Credits & License
+## Credits & License
 
-- **FSEC 2026 骆岗布局适配、16m 绕桩与 AI/脚本工程**：UNNC Speeduck / CDD'S STUDIO（[`hahaNewman`](https://github.com/hahaNewman)）
-- **底层赛道环境与原始素材**：Base environment by **S.Victor** · Additional textures by **Studio 397** · Original AC base by **Berlin, Kimi and Pyplant / NRTFSAE**
-- **开源协议**：本仓库文档、配置及自研脚本部分采用 [MIT License](LICENSE) 开源；底层场景素材版权归原作者所有。
+- **FSEC 2026 Luogang Layout Adaptation, 16 m Slaloms & AI/Track Scripting**: UNNC Speeduck / CDD'S STUDIO ([`hahaNewman`](https://github.com/hahaNewman))
+- **Base Environment & Original Assets**: Base environment by **S.Victor** · Additional textures by **Studio 397** · Original AC base by **Berlin, Kimi and Pyplant / NRTFSAE**
+- **License**: Documentation, configuration, and custom scripts in this repository are open-sourced under the [MIT License](LICENSE); base environment assets remain credited to their original authors.
